@@ -1,4 +1,5 @@
 # RAGFence
+(Retrieval-Augmented)
 
 RAGFence is a local-first cybersecurity capstone prototype. It checks whether a small RAG-style demo app keeps synthetic documents separated between two tenants.
 
